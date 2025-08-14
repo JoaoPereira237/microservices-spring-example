@@ -1,0 +1,13 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.project.sourcePaths": [
+    "apigateway/src/main/java",
+    "apigateway/src/test/java",
+    "hotel/src/main/java",
+    "hotel/src/test/java",
+    "reservation/src/main/java",
+    "reservation/src/test/java",
+    "discovery/src/main/java",
+    "discovery/src/test/java"
+  ]
+}
